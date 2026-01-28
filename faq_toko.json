@@ -1,0 +1,52 @@
+{
+  "faq": [
+    {
+      "tag": "cara_order",
+      "keywords": [
+        "cara order",
+        "cara pesan",
+        "cara beli",
+        "order lewat apa",
+        "beli dimana"
+      ],
+      "answer": "Untuk pemesanan di Toko Vivian (Vivian Collection) 😊\n\nKamu bisa order melalui:\n• WhatsApp: 05600451503\n• Instagram: @viviancollection\n• Atau datang langsung ke toko kami\n\n📍 Desa Ujungrusi, Kecamatan Adiwerna, Kabupaten Tegal."
+    },
+    {
+      "tag": "jam_operasional",
+      "keywords": [
+        "jam buka",
+        "jam operasional",
+        "toko buka jam berapa"
+      ],
+      "answer": "Jam operasional Toko Vivian:\n\n🗓️ Senin – Sabtu\n⏰ 08.00 – 21.00 WIB"
+    },
+    {
+      "tag": "produk_konveksi",
+      "keywords": [
+        "jual apa saja",
+        "produk apa saja",
+        "seragam sekolah",
+        "baju"
+      ],
+      "answer": "Produk Toko Vivian:\n\n🎒 Seragam Sekolah\n👕 Baju Muslim\n👔 Seragam Kerja\n👗 Baju Harian\n🧵 Terima jahit & konveksi custom"
+    },
+    {
+      "tag": "alamat",
+      "keywords": [
+        "alamat",
+        "lokasi",
+        "toko vivian dimana"
+      ],
+      "answer": "📍 Desa Ujungrusi, Kecamatan Adiwerna, Kabupaten Tegal, Jawa Tengah."
+    }
+  ],
+  "bad_words": [
+    "anjing",
+    "bangsat",
+    "kirik",
+    "kontol",
+    "memek",
+    "tolol",
+    "goblok"
+  ]
+}
