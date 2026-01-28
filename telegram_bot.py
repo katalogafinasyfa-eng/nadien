@@ -73,7 +73,12 @@ if __name__ == "__main__":
             webhook_url = os.getenv("WEBHOOK_URL")
             if webhook_url:
                 print("Bot berjalan lokal dengan webhook (v20.7)...")
-                application.run_webhook(listen="0.0.0.0", port=int(os.getenv("PORT", 8443)), url_path="telegram_webhook", webhook_url=webhook_url)
+                application.run_webhook(
+                    listen="0.0.0.0",
+                    port=int(os.getenv("PORT", 8443)),
+                    url_path="telegram_webhook",
+                    webhook_url=webhook_url
+                )
             else:
                 print("Bot berjalan lokal dengan polling (v20.7). WARNING: Pastikan tidak ada instance Railway yang berjalan.")
                 try:
